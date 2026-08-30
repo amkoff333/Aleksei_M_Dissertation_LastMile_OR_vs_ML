@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "python": "3.11.5",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "torch": "2.10.0",
+  "torch_cuda": false,
+  "numpy": "2.4.6",
+  "ortools": "9.15.6755",
+  "vrplib": "2.2.0",
+  "hygese": "0.1.0",
+  "tqdm": "4.65.0",
+  "matplotlib": "3.11.1",
+  "seaborn": "0.13.2"
+}
